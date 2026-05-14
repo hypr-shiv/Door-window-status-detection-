@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['door_closed', 'door_open', 'window_closed', 'window_open']
+
+roboflow:
+  workspace: mohits-workspace-5pgz5
+  project: window-door-status-detection
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mohits-workspace-5pgz5/window-door-status-detection/dataset/2
